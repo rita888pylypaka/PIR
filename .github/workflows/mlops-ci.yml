@@ -40,5 +40,4 @@ jobs:
         run: python src/train.py
  
       - name: Build Docker image
-        run: docker build -t churn-api-ci:latest .
-
+        run: docker build -t churn-api-ci:latest
